@@ -2,8 +2,6 @@
 
 An end-to-end consumer lending analytics case study using Excel, SQL Server, Python and Power BI. The project examines portfolio composition, borrower affordability, recorded repayment outcomes and concentrations of original principal associated with default-labelled loans.
 
-> **Data note:** The supplied files do not establish that the records are from a real lender. This repository presents the work as a consumer-lending analytics case study. Financial amounts are shown in dataset currency units because the source does not identify a currency.
-
 ## Business problem
 
 A consumer lending institution wants to understand the financial profile of its borrowers and identify concentrations of repayment risk across its loan portfolio. By combining loan application records with borrower profiles, the analysis evaluates credit score, debt-to-income ratio (DTI), loan characteristics, employment status and repeat borrowing alongside recorded loan-status outcomes. The goal is to support portfolio monitoring, affordability review and evidence-based risk-management discussions.
