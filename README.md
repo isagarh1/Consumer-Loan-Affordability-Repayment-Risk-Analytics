@@ -1,4 +1,4 @@
-# Consumer Lending Portfolio & Risk Analytics
+# Consumer Loan Affordability & Repayment Risk Analytics
 
 An end-to-end consumer lending analytics case study using Excel, SQL Server, Python and Power BI. The project examines portfolio composition, borrower affordability, recorded repayment outcomes and concentrations of original principal associated with default-labelled loans.
 
